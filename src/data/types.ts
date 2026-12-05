@@ -42,12 +42,13 @@ export type HeatmapShape = 'prism' | 'cylinder' | 'ribbon' | 'flatribbon' | 'mes
 
 /**
  * How the grid is drawn.
- * - `isometric`: 3D shapes, height and color both carry the value (default).
+ * - `3d`: isometric 3D shapes, height and color both carry the value (default).
+ *   `isometric`, the name until 1.4, means the same and stays valid.
  * - `flat`: a standard 2D heatmap of colored cells, only color carries the value.
  *   Ignores `shape`, `maxHeight`, `projectionAngle`, `labelMode`, `labelLift`,
  *   `showAxisWalls` and `heightGrid`.
  */
-export type HeatmapView = 'isometric' | 'flat';
+export type HeatmapView = '3d' | 'flat' | 'isometric';
 
 /**
  * User-defined palette: a flat `empty` color for zero values plus an ordered
@@ -119,7 +120,7 @@ export interface ValueDomain {
 export interface HeatmapOptions {
   cols: number;
   rows: number;
-  view?: HeatmapView;      // 3D shapes or a standard 2D heatmap (default: 'isometric')
+  view?: HeatmapView;      // 3D shapes or a standard 2D heatmap (default: '3d'; 'isometric' is the same)
   gridSize?: number;       // Size of each grid cell in pixels (default: 16)
   gap?: number;            // Gap between cells in pixels (default: 2)
   maxHeight?: number;      // Maximum height of a bar for max value in pixels (default: 40)

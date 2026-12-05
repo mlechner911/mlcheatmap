@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.5.0 (2026-12-05)
+
+- `view` takes `'3d'` beside `'flat'`; it is the default and the documented name. `'isometric'`, the name since 1.4.0, means the same and keeps working.
+- The demo has a View select for 3D and flat; composites lay flat blocks side by side.
+
 ## 1.4.1 (2026-11-04)
 
 - Fixed bars not lifting on hover while `animated` was on, the default.

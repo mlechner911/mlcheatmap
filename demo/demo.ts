@@ -154,7 +154,7 @@ function updateHeatmap() {
   const showGrid = showGridSwitch.checked;
   const interactive = interactiveSwitch.checked;
   const shape = shapeSelect.value as 'prism' | 'cylinder' | 'ribbon' | 'flatribbon' | 'mesh';
-  const view = viewSelect.value as 'isometric' | 'flat';
+  const view = viewSelect.value as '3d' | 'flat';
   const flat = view === 'flat';
   // What only the 3D view reads: greyed out rather than hidden, so the panel
   // does not jump when the view changes.

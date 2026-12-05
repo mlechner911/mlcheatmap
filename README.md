@@ -220,7 +220,7 @@ Configure the output by passing these settings to `.render()` or `renderHeatmap(
 | `maxHeight` | `number` | `40` | Maximum height of a 3D bar (for max value) in pixels. |
 | `colorScheme`| `string \| CustomColorScheme` | `'github'` | Presets: `'github'`, `'emerald'`, `'sky'`, `'coral'`, `'amber'`, `'purple'`, `'sunset'`, `'grayscale'`. |
 | `dark` | `boolean` | `false` | Enable dark theme color schemes. |
-| `view` | `'isometric' \| 'flat'` | `'isometric'` | 3D shapes, or a standard 2D heatmap of colored cells. |
+| `view` | `'3d' \| 'flat'` | `'3d'` | 3D shapes, or a standard 2D heatmap of colored cells. `'isometric'`, the name until 1.4, still works. |
 | `shape` | `'prism' \| 'cylinder' \| 'ribbon' \| 'flatribbon' \| 'mesh'` | `'prism'` | Visual layout style. |
 | `opacity` | `number` | `1.0` | Opacity value from `0.1` to `1.0`. |
 | `showGrid` | `boolean` | `true` | Show isometric grid floor layout lines. |

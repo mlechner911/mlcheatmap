@@ -203,7 +203,7 @@ Du kannst die Darstellung anpassen, indem du diese Einstellungen an `.render()` 
 | `maxHeight` | `number` | `40` | Maximale Höhe eines 3D-Balkens (für den Höchstwert) in Pixeln. |
 | `colorScheme`| `string \| CustomColorScheme` | `'github'` | Presets: `'github'`, `'emerald'`, `'sky'`, `'coral'`, `'amber'`, `'purple'`, `'sunset'`, `'grayscale'`. |
 | `dark` | `boolean` | `false` | Aktiviert die Dark-Mode-Farbvarianten. |
-| `view` | `'isometric' \| 'flat'` | `'isometric'` | 3D-Formen oder eine normale 2D-Heatmap aus farbigen Zellen. |
+| `view` | `'3d' \| 'flat'` | `'3d'` | 3D-Formen oder eine normale 2D-Heatmap aus farbigen Zellen. `'isometric'`, der Name bis 1.4, gilt weiter. |
 | `shape` | `'prism' \| 'cylinder' \| 'ribbon' \| 'flatribbon' \| 'mesh'` | `'prism'` | Layout-Form. |
 | `opacity` | `number` | `1.0` | Deckkraft der 3D-Objektkörper (0.1 bis 1.0). |
 | `showGrid` | `boolean` | `true` | Zeigt die Boden-Gitterlinien im isometrischen Raum. |

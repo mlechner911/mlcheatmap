@@ -240,8 +240,11 @@ describe('presets', () => {
 });
 
 describe('the default view', () => {
-  it('stays isometric', () => {
-    expect(grid().render({})).toBe(grid().render({ view: 'isometric' }));
-    expect(grid().render({})).toContain('<polygon');
+  it('is 3D, named \'3d\' or, as until 1.4, \'isometric\'', () => {
+    const plain = grid().render({});
+    expect(plain).toBe(grid().render({ view: '3d' }));
+    expect(plain).toBe(grid().render({ view: 'isometric' }));
+    expect(plain).toContain('<polygon');
+    expect(plain).toContain('iso-view-3d');
   });
 });
