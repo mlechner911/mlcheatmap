@@ -6,7 +6,7 @@
 
 | Option | Type | Default | Meaning |
 |---|---|---|---|
-| `view` | `'isometric' \| 'flat'` | `'isometric'` | 3D shapes, or a standard 2D heatmap |
+| `view` | `'3d' \| 'flat'` | `'3d'` | 3D shapes, or a standard 2D heatmap (`'isometric'`, the name until 1.4, is the same as `'3d'`) |
 | `gridSize` | `number` | `16` | Cell size in pixels |
 | `gap` | `number` | `2` | Gap between cells in pixels |
 | `maxHeight` | `number` | `40` | Height of the tallest column in pixels |
