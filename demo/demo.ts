@@ -83,6 +83,7 @@ const projectionAngleInput = document.getElementById('projectionAngle') as HTMLI
 const labelPositionSelect = document.getElementById('labelPosition') as HTMLSelectElement;
 const labelModeSelect = document.getElementById('labelMode') as HTMLSelectElement;
 const shapeSelect = document.getElementById('shapeSelect') as HTMLSelectElement;
+const viewSelect = document.getElementById('viewSelect') as HTMLSelectElement;
 const opacityInput = document.getElementById('opacity') as HTMLInputElement;
 const zeroColorSelect = document.getElementById('zeroColorSelect') as HTMLSelectElement;
 const zeroColorPicker = document.getElementById('zeroColorPicker') as HTMLInputElement;
@@ -153,6 +154,13 @@ function updateHeatmap() {
   const showGrid = showGridSwitch.checked;
   const interactive = interactiveSwitch.checked;
   const shape = shapeSelect.value as 'prism' | 'cylinder' | 'ribbon' | 'flatribbon' | 'mesh';
+  const view = viewSelect.value as 'isometric' | 'flat';
+  const flat = view === 'flat';
+  // What only the 3D view reads: greyed out rather than hidden, so the panel
+  // does not jump when the view changes.
+  for (const control of [shapeSelect, maxHeightInput, projectionAngleInput, labelModeSelect, heightGridSwitch, flatZeroSwitch]) {
+    control.disabled = flat;
+  }
   const opacity = parseFloat(opacityInput.value);
   const animated = animationSwitch.checked;
   const renderFlatZero = flatZeroSwitch.checked;
@@ -161,7 +169,7 @@ function updateHeatmap() {
   const useSvg2Mesh = useSvg2MeshSwitch.checked;
   const shading = meshShadingSwitch.checked;
 
-  meshOptionsGroup.style.display = (shape === 'mesh') ? 'block' : 'none';
+  meshOptionsGroup.style.display = (shape === 'mesh' && !flat) ? 'block' : 'none';
 
   // Read zero color options
   let zeroColor: string | undefined = undefined;
@@ -201,6 +209,7 @@ function updateHeatmap() {
 
   // Common Heatmap Options
   const commonOptions = {
+    view,
     gridSize,
     gap,
     maxHeight,
@@ -228,7 +237,7 @@ function updateHeatmap() {
       padding: rowLabelPadding,
       borderRadius: rowLabelRadius
     },
-    heightGrid: heightGridSwitch.checked ? {
+    heightGrid: heightGridSwitch.checked && !flat ? {
       ticks: parseInt(heightGridTicksInput.value, 10) || 5,
       solid: heightGridSolidSwitch.checked
     } : undefined
@@ -361,6 +370,12 @@ heightGridSwitch.addEventListener('change', () => {
   heightGridOptionsGroup.style.display = heightGridSwitch.checked ? 'block' : 'none';
 });
 
+// The two views place column labels on different sides by default: in front of
+// the 3D grid, above the flat one.
+viewSelect.addEventListener('change', () => {
+  labelPositionSelect.value = viewSelect.value === 'flat' ? 'behind' : 'front';
+});
+
 // Setup Tab switching
 presetTabs.forEach(tab => {
   tab.addEventListener('click', (e) => {
@@ -439,6 +454,10 @@ presetTabs.forEach(tab => {
       maxHeightInput.value = '40';
       interpolateColorsSwitch.checked = false;
     }
+    // A preset's label side is chosen for 3D; flat grids carry them above.
+    if (viewSelect.value === 'flat') {
+      labelPositionSelect.value = 'behind';
+    }
 
     updateHeatmap();
   });
@@ -455,6 +474,7 @@ const controls = [
   labelPositionSelect,
   labelModeSelect,
   shapeSelect,
+  viewSelect,
   opacityInput,
   animationSwitch,
   flatZeroSwitch,

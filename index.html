@@ -225,6 +225,14 @@
           <h4 class="h6 fw-bold mb-3">Geometry & Dimensions</h4>
 
           <div class="mb-3">
+            <label for="viewSelect" class="form-label">View</label>
+            <select id="viewSelect" class="form-select">
+              <option value="isometric" selected>3D (Isometric Bars)</option>
+              <option value="flat">Flat (Standard 2D Heatmap)</option>
+            </select>
+          </div>
+
+          <div class="mb-3">
             <label for="gridSize" class="form-label d-flex justify-content-between">
               <span>Grid Spacing:</span>
               <span id="gridSizeVal" class="text-muted">16px</span>
