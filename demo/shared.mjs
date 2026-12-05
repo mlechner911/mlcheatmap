@@ -197,9 +197,25 @@ function compositeBlockOptions(options, values) {
     showAxisWalls: true,
     axisWallHeight: 28,
     labelLift: 28, // seat labels on the wall tops
-    rowLabelAngle: -90, // vertical day labels: zero overlap
+    // Vertical day labels stand on the 3D walls without overlap; in a flat grid
+    // they would be stacked on one another, so there they lie horizontally.
+    rowLabelAngle: options.view === 'flat' ? 0 : -90,
     rowLabelStyle: { backgroundColor: options.dark ? '#1f2937' : '#ffffff', backgroundOpacity: 0.85, padding: 3, borderRadius: 3 },
   };
+}
+
+/**
+ * How far one grid column moves a block: along the isometric axis in 3D, straight
+ * to the right in the flat view, where a cell is gridSize wide including its gap.
+ */
+function columnStep(options, defaults) {
+  const gridSize = options.gridSize ?? defaults.gridSize;
+  const gap = options.gap ?? defaults.gap;
+  if (options.view === 'flat') {
+    return { x: gridSize, y: 0 };
+  }
+  const rad = ((options.projectionAngle ?? 30) * Math.PI) / 180;
+  return { x: (gridSize + gap) * Math.cos(rad), y: (gridSize + gap) * Math.sin(rad) };
 }
 
 function blockBounds(svg, dx, dy) {
@@ -216,9 +232,12 @@ function compositeSvg(blocks, title, options) {
   const minY = Math.min(...blocks.map((b) => b.bounds.minY));
   const maxY = Math.max(...blocks.map((b) => b.bounds.maxY));
   const padding = options.padding ?? 20;
-  const width = (maxX - minX) + 2 * padding;
+  // Wide enough for the title too: a flat composite is narrower than its 3D
+  // twin, and a long title was cut off at both ends.
+  const titleWidth = title ? Math.max(...title.split('\n').map((l) => l.length)) * 14 * 0.6 : 0;
+  const width = Math.max(maxX - minX, titleWidth) + 2 * padding;
   const height = (maxY - minY) + 2 * padding;
-  const viewX = minX - padding;
+  const viewX = (minX + maxX) / 2 - width / 2;
   const viewY = minY - padding;
   const titleColor = options.dark ? '#f0f6fc' : '#24292f';
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${viewX.toFixed(2)} ${viewY.toFixed(2)} ${width.toFixed(2)} ${height.toFixed(2)}" width="100%" height="100%">
@@ -236,19 +255,18 @@ function compositeSvg(blocks, title, options) {
 export function renderMonthBlocks({ presets, year, months, events, options, title, startOfWeek = 1 }) {
   const blockOptions = compositeBlockOptions(options, events.map((ev) => ev.value));
   const spacerCols = 2; // extra air so back labels of block N+1 clear block N
-  const gridSize = options.gridSize ?? 16;
-  const gap = options.gap ?? 2;
-  const rad = ((options.projectionAngle ?? 30) * Math.PI) / 180;
-  const stepX = (gridSize + gap) * Math.cos(rad);
-  const stepY = (gridSize + gap) * Math.sin(rad);
+  const { x: stepX, y: stepY } = columnStep(options, { gridSize: 16, gap: 2 });
 
   let accumulatedCols = 0;
+  // Side by side and flat, a month's week labels run into each other at small
+  // sizes; the month name over each block says what they did.
+  const monthOnly = options.monthLabelsOnly ?? options.view === 'flat';
   const blocks = months.map((m, i) => {
     const grid = presets.aggregateMonth(events.filter((ev) => ev.date.getMonth() === m), { year, month: m, startOfWeek });
     const mSvg = grid.render({
       ...blockOptions,
       showRowLabels: i === 0,
-      colLabels: grid.colLabels.map((w, ci) => (ci === 0 ? MONTH_NAMES[m] : options.monthLabelsOnly ? '' : w)),
+      colLabels: grid.colLabels.map((w, ci) => (ci === 0 ? MONTH_NAMES[m] : monthOnly ? '' : w)),
       title: undefined,
     });
     const colOffset = accumulatedCols + i * spacerCols;
@@ -290,10 +308,9 @@ export function renderMultiMonth({ presets, options, startOfWeek = 1 }) {
   });
 
   const spacerCols = 1;
-  const step = (gridMay.cols + spacerCols) * ((options.gridSize ?? 20) + (options.gap ?? 3));
-  const rad = ((options.projectionAngle ?? 30) * Math.PI) / 180;
-  const dx = step * Math.cos(rad);
-  const dy = step * Math.sin(rad);
+  const step = columnStep(options, { gridSize: 20, gap: 3 });
+  const dx = (gridMay.cols + spacerCols) * step.x;
+  const dy = (gridMay.cols + spacerCols) * step.y;
 
   return compositeSvg(
     [
