@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.7.0 (2026-12-17)
+
+- The package now contains the examples of the [playground](https://play.mlcgo.eu/isometric-heatmap) under `playground/`; the library itself is unchanged.
+
 ## 1.6.0 (2026-12-17)
 
 - Labels in front of the grid now move down when negative values would cover them. Charts without such an overlap look the same; `labelLift: 0` restores the old position.
