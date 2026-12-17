@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "id": "isometric-heatmap",
+  "title": "Isometric Heatmap",
+  "version": "1.7.0",
+  "runner": "browser",
+  "imports": {
+    "mlc-isometric-heatmap": "https://unpkg.com/mlc-isometric-heatmap@{version}/dist/index.es.js",
+    "mlc-isometric-heatmap/presets": "https://unpkg.com/mlc-isometric-heatmap@{version}/dist/presets.es.js"
+  },
+  "styles": [],
+  "types": {
+    "mlc-isometric-heatmap": "https://unpkg.com/mlc-isometric-heatmap@{version}/dist/index.d.ts",
+    "mlc-isometric-heatmap/presets": "https://unpkg.com/mlc-isometric-heatmap@{version}/dist/presets.d.ts"
+  },
+  "previewHtml": "<div id=\"chart\"></div>",
+  "examples": [
+    {
+      "id": "calendar-month",
+      "title": "Calendar month",
+      "file": "examples/calendar-month.ts"
+    },
+    {
+      "id": "flat",
+      "title": "Flat heatmap",
+      "file": "examples/flat.ts"
+    },
+    {
+      "id": "basic",
+      "title": "Basic grid",
+      "file": "examples/basic.ts"
+    },
+    {
+      "id": "calendar",
+      "title": "Calendar year",
+      "file": "examples/calendar.ts"
+    },
+    {
+      "id": "shapes",
+      "title": "Shapes per row",
+      "file": "examples/shapes.ts"
+    },
+    {
+      "id": "weekly-hours",
+      "title": "Hours of a week",
+      "file": "examples/weekly-hours.ts"
+    },
+    {
+      "id": "negative-values",
+      "title": "Negative values",
+      "file": "examples/negative-values.ts"
+    },
+    {
+      "id": "axis-labels",
+      "title": "Labels without overlaps",
+      "file": "examples/axis-labels.ts"
+    },
+    {
+      "id": "shared-scale",
+      "title": "Months on a shared scale",
+      "file": "examples/shared-scale.ts"
+    },
+    {
+      "id": "axis-walls",
+      "title": "Axes and walls",
+      "file": "examples/axis-walls.ts"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": true,
+    "declaration": false,
+    "emitDeclarationOnly": false,
+    "rootDir": ".",
+    "paths": {
+      "mlc-isometric-heatmap": ["./src/index.ts"],
+      "mlc-isometric-heatmap/presets": ["./src/presets.ts"]
+    }
+  },
+  "include": ["playground/**/*.ts"]
+}

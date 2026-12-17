@@ -1,5 +1,5 @@
-// VERSION is the single source of the version. This writes it into package.json
-// and package-lock.json, or with --check fails if one of them differs.
+// VERSION is the single source of the version. This writes it into package.json,
+// package-lock.json and the playground manifest, or with --check fails if one of them differs.
 import { readFileSync, writeFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 
@@ -13,7 +13,7 @@ if (!/^\d+\.\d+\.\d+$/.test(version)) {
 }
 
 let stale = 0;
-for (const file of ["package.json", "package-lock.json"]) {
+for (const file of ["package.json", "package-lock.json", "playground/playground.json"]) {
   const path = `${root}${file}`;
   const manifest = JSON.parse(readFileSync(path, "utf8"));
   // The lockfile repeats the version in the entry of the root package.

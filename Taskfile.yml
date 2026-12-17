@@ -8,12 +8,12 @@ tasks:
     silent: true
 
   version:sync:
-    desc: Write the number in VERSION into package.json and package-lock.json
+    desc: Write the number in VERSION into package.json, package-lock.json and the playground manifest
     cmds:
       - npm run version:sync
 
   version:check:
-    desc: Fail if package.json or package-lock.json differs from VERSION
+    desc: Fail if one of these files differs from VERSION
     cmds:
       - npm run version:check
 
@@ -34,8 +34,9 @@ tasks:
       - npm run build:demo
 
   test:
-    desc: Run the unit tests
+    desc: Type-check the playground examples and run the unit tests
     cmds:
+      - npm run check:playground
       - npm test
 
   book:images:
