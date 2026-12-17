@@ -197,13 +197,23 @@ const calendarSvg = calendar.render({ colorScheme: 'emerald' });
 
 ### 3. Flat Heatmap
 
-Need a standard heatmap instead of a landscape? Add `view: 'flat'`. Data, presets and colors stay the same:
+If you insist, you can render ugly heatmaps too ;) Add `view: 'flat'`. Data, presets and colors stay the same:
 
 ```typescript
+import { presets } from 'mlc-isometric-heatmap/presets';
+
+// Thirty days of sample data
+const september = Array.from({ length: 30 }, (_, i) => ({
+  date: `2026-09-${String(i + 1).padStart(2, '0')}`,
+  value: Math.round(14 + 6 * Math.sin(i / 3) + (i % 7 >= 5 ? -4 : 2)),
+}));
+
 const svg = presets
-  .aggregateCalendarMonth(days, { year: 2026, month: 8 })
+  .aggregateCalendarMonth(september, { year: 2026, month: 8, startOfWeek: 1, weekLabel: (week) => `Week ${week}` })
   .render({ view: 'flat', colorScheme: 'emerald' });
 ```
+
+![Flat calendar heatmap of September 2026](https://raw.githubusercontent.com/mlechner911/mlcheatmap/main/book/images/flat_calendar_september.svg)
 
 Rows sit on the left and columns on top; `labelPosition: 'front'` moves the columns below the grid. Only color carries the value here, so the chart loses the grayscale and colorblind readability of the 3D view. `shape`, `maxHeight`, `projectionAngle`, `labelMode`, `labelLift`, `showAxisWalls` and `heightGrid` have no effect.
 
