@@ -39,6 +39,7 @@ ergeben ein brauchbares Bild.
 | `opacity` | `1.0` | Deckkraft der Säulen |
 | `showGrid` | `true` | Rasterlinien auf dem Boden |
 | `labelPosition` | `'front'` | Beschriftung vor oder hinter dem Raster |
+| `labelLift` | automatisch | Beschriftung anheben (px); ohne Angabe weicht sie vorn negativen Werten nach unten aus |
 | `interactive` | `true` | Tooltips und Hervorhebung beim Überfahren |
 | `animated` | `true` | Gestaffelter Aufbau beim Laden |
 

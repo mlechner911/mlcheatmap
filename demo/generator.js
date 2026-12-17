@@ -538,15 +538,6 @@ if (Object.keys(rowLabelStyle).length > 0) {
 
 if (args['no-title']) options.title = undefined;
 
-// Bars below the floor reach down into the labels in front of them, so move those labels clear.
-if (args['clear-negative-labels']) {
-  const values = dataPoints.map((point) => point.value).filter((value) => value !== null);
-  const lowest = Math.min(...values);
-  const largest = Math.max(...values.map(Math.abs));
-  // A bit more than the depth: horizontal labels need room on their other side as well.
-  if (lowest < 0) options.labelLift = 1.3 * (lowest / largest) * (options.maxHeight ?? 40);
-}
-
 // Render SVG and write to file
 try {
   const svg = renderHeatmap(dataPoints, options);

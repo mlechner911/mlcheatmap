@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.6.0 (2026-12-17)
+
+- Labels in front of the grid now move down when negative values would cover them. Charts without such an overlap look the same; `labelLift: 0` restores the old position.
+
 ## 1.5.0 (2026-12-05)
 
 - `view` takes `'3d'` beside `'flat'`; it is the default and the documented name. `'isometric'`, the name since 1.4.0, means the same and keeps working.

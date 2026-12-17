@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-83.64 -20.50 526.68 368.88" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-83.64 -20.50 526.68 352.68" width="100%" height="100%">
     <!-- Generated with MLC Isometric 3D Heatmap Library -->
     <metadata>
     <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
              xmlns:dc="http://purl.org/dc/elements/1.1/">
       <rdf:Description rdf:about="">
         <dc:creator>Michael Lechner</dc:creator>
-        <dc:date>2026-11-04</dc:date>
+        <dc:date>2026-12-17</dc:date>
         <dc:title>MLC Isometric 3D Heatmap</dc:title>
         <dc:description>Generated with MLC Isometric 3D Heatmap Library</dc:description>
       </rdf:Description>
@@ -170,12 +170,12 @@
 <g class="iso-bar iso-d24 iso-neg" data-col="23" data-row="1" data-value="-16" stroke-linejoin="round"><title>Series B (Background), 23:00 — Value: -16</title><polygon class="iso-face-left" points="329.96,225.00 342.95,232.50 342.95,264.50 329.96,257.00" fill="#0270a9" stroke="#0270a9" /><polygon class="iso-face-right" points="342.95,232.50 355.94,225.00 355.94,257.00 342.95,264.50" fill="#015c8b" stroke="#015c8b" /><polygon class="iso-face-top" points="342.95,217.50 329.96,225.00 342.95,232.50 355.94,225.00" fill="#0284c7" stroke="#0284c7" /></g>
 <polygon class="iso-grid-cell" points="327.36,225.00 311.77,234.00 327.36,243.00 342.95,234.00" fill="none" stroke="#e1e4e8" stroke-width="0.5" />
 <g class="iso-bar iso-d25" data-col="23" data-row="2" data-value="14" stroke-linejoin="round"><title>Series C (Network), 23:00 — Value: 14</title><polygon class="iso-face-left" points="314.37,206.00 327.36,213.50 327.36,241.50 314.37,234.00" fill="#c74b0a" stroke="#c74b0a" /><polygon class="iso-face-right" points="327.36,213.50 340.35,206.00 340.35,234.00 327.36,241.50" fill="#a43e08" stroke="#a43e08" /><polygon class="iso-face-top" points="327.36,198.50 314.37,206.00 327.36,213.50 340.35,206.00" fill="#ea580c" stroke="#ea580c" /></g>
-<g class="iso-col-labels"><g transform="translate(-42.09 86.80) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12AM</text></g>
-<g transform="translate(51.44 140.80) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6AM</text></g>
-<g transform="translate(144.97 194.80) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12PM</text></g>
-<g transform="translate(238.50 248.80) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6PM</text></g></g>
-<g class="iso-row-labels"><g transform="translate(369.45 275.80) rotate(30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Users (A)</text></g>
-<g transform="translate(353.86 284.80) rotate(30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Background (B)</text></g>
-<g transform="translate(338.27 293.80) rotate(30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Network (C)</text></g></g>
+<g class="iso-col-labels"><g transform="translate(-42.09 70.60) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12AM</text></g>
+<g transform="translate(51.44 124.60) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6AM</text></g>
+<g transform="translate(144.97 178.60) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12PM</text></g>
+<g transform="translate(238.50 232.60) rotate(-30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6PM</text></g></g>
+<g class="iso-row-labels"><g transform="translate(369.45 259.60) rotate(30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Users (A)</text></g>
+<g transform="translate(353.86 268.60) rotate(30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Background (B)</text></g>
+<g transform="translate(338.27 277.60) rotate(30)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Network (C)</text></g></g>
     </g>
   </svg>

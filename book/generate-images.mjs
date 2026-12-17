@@ -50,7 +50,7 @@ function adjust(args) {
   if (!joined.includes("--row-label-bg")) result.push("--label-mode=axis");
   // Composites are crowded: month names only, and every other weekday, in a larger size.
   if (isComposite) result.push("--month-labels-only", "--row-label-interval=2");
-  else result.push("--col-label-interval=auto", "--clear-negative-labels");
+  else result.push("--col-label-interval=auto");
   if (isStyled) result.push("--padding=48"); // Their labels are wider than the layout assumes.
   return result;
 }

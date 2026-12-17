@@ -144,7 +144,7 @@ export interface HeatmapOptions {
   rowLabelAngle?: number;  // Row label rotation in degrees about the anchor (default: 0). ~-projectionAngle aligns labels with the row axis.
   labelMode?: LabelMode;     // Orientation of axis labels (default: 'screen')
   labelFontSize?: number;    // Font size of axis labels in px (default: 9)
-  labelLift?: number;        // Vertical uplift in px for all axis labels (default: 0). Set to wall height to seat labels on top of axis walls.
+  labelLift?: number;        // Vertical uplift in px for all axis labels. Set to wall height to seat labels on top of axis walls. By default, labels in front of the grid move down as far as negative values require; 0 turns that off.
   showRowLabels?: boolean; // Toggle visibility of row labels (default: true). NOTE: pass false to hide labels inherited from a HeatmapGrid — passing rowLabels: undefined falls back to the grid's own labels.
   rowLabelStyle?: RowLabelStyle; // Styling options for row labels
   interactive?: boolean;   // Enable SVG hover effects & tooltips (default: true)
