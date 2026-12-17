@@ -2,13 +2,13 @@
 import { existsSync, readFileSync } from "node:fs";
 
 const metaFile = "mlcprodweb/meta.yaml";
-const { version } = JSON.parse(readFileSync("package.json", "utf8"));
+const version = readFileSync("VERSION", "utf8").trim();
 
 // A separate private clone, which public checkouts do not have.
 if (existsSync(metaFile)) {
   const listed = /^version:\s*"?([^"\s]+)"?/m.exec(readFileSync(metaFile, "utf8"))?.[1];
   if (listed !== version) {
-    console.error(`${metaFile} says ${listed}, but package.json says ${version}.`);
+    console.error(`${metaFile} says ${listed}, but VERSION says ${version}.`);
     console.error("Update and push mlcprodweb first.");
     process.exit(1);
   }

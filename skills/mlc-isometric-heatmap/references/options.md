@@ -79,7 +79,7 @@ const svg = grid.render({
 | `labelMode` | `'screen' \| 'axis'` | `'screen'` | `'axis'` runs the text along the grid axis |
 | `labelPosition` | `'behind' \| 'front'` | `'front'` | Which side of the grid gets the labels; in the flat view the default is `'behind'`, above the grid |
 | `labelFontSize` | `number` | `9` | Font size in pixels |
-| `labelLift` | `number` | `0` | Moves labels up in pixels, for example onto a wall |
+| `labelLift` | `number` | automatic | Moves labels up in pixels, for example onto a wall; negative values move them down. Left out, labels in front of the grid move down just far enough to stay clear of negative values. `0` turns that off |
 | `colLabelAngle`, `rowLabelAngle` | `number` | `0` | Rotation in degrees, ignored with `labelMode: 'axis'` |
 | `showRowLabels` | `boolean` | `true` | `false` hides labels inherited from a grid |
 | `rowLabelStyle` | object | | `show`, `fontSize`, `fontFamily`, `color`, `backgroundColor`, `backgroundOpacity`, `padding`, `borderRadius` |

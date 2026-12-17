@@ -10,6 +10,7 @@ import { type GeometryConfig, getGridIntersection, shapeForRow } from './geometr
 import { calculateBounds } from './bounds';
 import { renderColLabels, renderRowLabels } from './labels';
 import { getLabelLines, requiredLabelStep, thinLabels } from './label-layout';
+import { clearHangingShapes, type LabelLifts } from './label-clearance';
 import { renderAxis, renderAxisWalls, renderHeightGridWall } from './axes';
 import { renderCell } from './cell';
 import { renderFlatHeatmap } from './flat';
@@ -98,7 +99,6 @@ export function renderHeatmap(
   const opacity = options.opacity ?? 1.0;
   const animated = options.animated ?? true;
   const renderFlatZero = options.renderFlatZero ?? true;
-  const labelLift = options.labelLift ?? 0;
 
   // Calculate angle constants dynamically
   const rad = (projectionAngle * Math.PI) / 180;
@@ -190,6 +190,28 @@ export function renderHeatmap(
   const rowLabelInterval = typeof options.rowLabelInterval === 'number' ? options.rowLabelInterval : 1;
   const visibleRowLabels = showRowLabels !== false ? rowLabels : undefined;
 
+  const labelLifts: LabelLifts = options.labelLift !== undefined
+    ? { col: options.labelLift, row: options.labelLift }
+    : clearHangingShapes({
+        cols,
+        rows,
+        shape: options.shape,
+        maxHeight,
+        maxAbsValue,
+        geometryConfig,
+        getPoint,
+        colLabels,
+        rowLabels: visibleRowLabels,
+        colLabelInterval,
+        rowLabelInterval,
+        colLabelAngle,
+        rowLabelAngle,
+        rowLabelStyle,
+        labelFontSize,
+        labelMode,
+        lines: labelLines
+      });
+
   // Pre-calculate bounds
   const showAxisWalls = options.showAxisWalls ?? false;
   const bounds = calculateBounds({
@@ -216,7 +238,7 @@ export function renderHeatmap(
     axisWallHeight: showAxisWalls ? (options.axisWallHeight ?? maxHeight) : undefined,
     colLabelAngle,
     rowLabelAngle,
-    labelLift
+    labelLifts
   });
 
   // Generate SVG elements cell-by-cell
@@ -302,7 +324,7 @@ export function renderHeatmap(
       labelFontSize,
       escapeHtml,
       labelAngle: colLabelAngle,
-      labelLift
+      labelLift: labelLifts.col
     });
     const target = labelPosition === 'front' || showAxisWalls ? foregroundElements : backgroundElements;
     target.push(colLabelsSvg);
@@ -321,7 +343,7 @@ export function renderHeatmap(
       escapeHtml,
       rowLabelStyle,
       labelAngle: rowLabelAngle,
-      labelLift
+      labelLift: labelLifts.row
     });
     const target = labelPosition === 'front' || hasHeightGrid || showAxisWalls ? foregroundElements : backgroundElements;
     target.push(rowLabelsSvg);

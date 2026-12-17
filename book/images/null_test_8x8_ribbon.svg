@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-188.46 -33.25 376.92 302.03" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-188.46 -33.25 376.92 276.38" width="100%" height="100%">
     <!-- Generated with MLC Isometric 3D Heatmap Library -->
     <metadata>
     <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
              xmlns:dc="http://purl.org/dc/elements/1.1/">
       <rdf:Description rdf:about="">
         <dc:creator>Michael Lechner</dc:creator>
-        <dc:date>2026-11-04</dc:date>
+        <dc:date>2026-12-17</dc:date>
         <dc:title>MLC Isometric 3D Heatmap</dc:title>
         <dc:description>Generated with MLC Isometric 3D Heatmap Library</dc:description>
       </rdf:Description>
@@ -146,21 +146,21 @@
 <g class="iso-bar iso-surface iso-d13 iso-neg" data-col="7" data-row="6" data-value="-1"><title>Col 7, Row 6: -1</title><polygon class="iso-face-left" points="19.49,156.75 1.30,167.25 1.30,167.25 19.49,156.75" fill="#d8aeb3" stroke="#d8aeb3" stroke-linejoin="round" /><polygon class="iso-face-right" points="40.27,168.75 22.08,179.25 22.08,179.25 40.27,168.75" fill="#b29094" stroke="#b29094" stroke-linejoin="round" /><path class="iso-face-right" d="M 19.49,156.75 L 19.49,156.75 C 22.95,159.19 26.41,163.42 29.88,165.42 L 29.88,162.75 Z" fill="#b29094" stroke="#b29094" /><path class="iso-face-right" d="M 29.88,162.75 L 29.88,165.42 C 33.34,167.42 36.81,167.19 40.27,168.75 L 40.27,168.75 Z" fill="#b29094" stroke="#b29094" /><path class="iso-face-top" d="M 1.30,167.25 C 4.76,169.69 8.23,173.92 11.69,175.92 L 29.88,165.42 C 26.41,163.42 22.95,159.19 19.49,156.75 Z" fill="#fecdd3" stroke="#fecdd3" /><path class="iso-face-top" d="M 11.69,175.92 C 15.16,177.92 18.62,177.69 22.08,179.25 L 40.27,168.75 C 36.81,167.19 33.34,167.42 29.88,165.42 Z" fill="#fecdd3" stroke="#fecdd3" /><path class="iso-face-top" d="M 1.30,167.25 C 4.76,169.25 8.23,171.25 11.69,173.25 L 29.88,162.75 C 26.41,160.75 22.95,158.75 19.49,156.75 Z" fill="#fecdd3" stroke="#fecdd3" /><path class="iso-face-top" d="M 11.69,173.25 C 15.16,175.25 18.62,177.25 22.08,179.25 L 40.27,168.75 C 36.81,166.75 33.34,164.75 29.88,162.75 Z" fill="#fecdd3" stroke="#fecdd3" /><path class="iso-face-right" d="M 1.30,167.25 L 1.30,167.25 C 4.76,169.69 8.23,173.92 11.69,175.92 L 11.69,173.25 Z" fill="#b29094" stroke="#b29094" /><path class="iso-face-right" d="M 11.69,173.25 L 11.69,175.92 C 15.16,177.92 18.62,177.69 22.08,179.25 L 22.08,179.25 Z" fill="#b29094" stroke="#b29094" /></g>
 <polygon class="iso-grid-cell" points="0.00,168.00 -20.78,180.00 0.00,192.00 20.78,180.00" fill="none" stroke="#e1e4e8" stroke-width="0.5" />
 <g class="iso-bar iso-surface iso-d14 iso-neg" data-col="7" data-row="7" data-value="-13"><title>Col 7, Row 7: -13</title><polygon class="iso-face-right" points="19.49,180.75 1.30,191.25 1.30,191.25 19.49,180.75" fill="#6f0d28" stroke="#6f0d28" stroke-linejoin="round" /><path class="iso-face-right" d="M -1.30,168.75 L -1.30,192.75 C 2.17,198.31 5.63,207.42 9.09,209.42 L 9.09,174.75 Z" fill="#6f0d28" stroke="#6f0d28" /><path class="iso-face-right" d="M 9.09,174.75 L 9.09,209.42 C 12.56,211.42 16.02,184.53 19.49,180.75 L 19.49,180.75 Z" fill="#6f0d28" stroke="#6f0d28" /><path class="iso-face-top" d="M -19.49,203.25 C -16.02,208.81 -12.56,217.92 -9.09,219.92 L 9.09,209.42 C 5.63,207.42 2.17,198.31 -1.30,192.75 Z" fill="#9f1239" stroke="#9f1239" /><path class="iso-face-top" d="M -9.09,219.92 C -5.63,221.92 -2.17,195.03 1.30,191.25 L 19.49,180.75 C 16.02,184.53 12.56,211.42 9.09,209.42 Z" fill="#9f1239" stroke="#9f1239" /><path class="iso-face-top" d="M -19.49,179.25 C -16.02,181.25 -12.56,183.25 -9.09,185.25 L 9.09,174.75 C 5.63,172.75 2.17,170.75 -1.30,168.75 Z" fill="#9f1239" stroke="#9f1239" /><path class="iso-face-top" d="M -9.09,185.25 C -5.63,187.25 -2.17,189.25 1.30,191.25 L 19.49,180.75 C 16.02,178.75 12.56,176.75 9.09,174.75 Z" fill="#9f1239" stroke="#9f1239" /><path class="iso-face-right" d="M -19.49,179.25 L -19.49,203.25 C -16.02,208.81 -12.56,217.92 -9.09,219.92 L -9.09,185.25 Z" fill="#6f0d28" stroke="#6f0d28" /><path class="iso-face-right" d="M -9.09,185.25 L -9.09,219.92 C -5.63,221.92 -2.17,195.03 1.30,191.25 L 1.30,191.25 Z" fill="#6f0d28" stroke="#6f0d28" /></g>
-<g class="iso-col-labels"><g transform="translate(-160.04 157.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C0</text></g>
-<g transform="translate(-139.26 169.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C1</text></g>
-<g transform="translate(-118.47 181.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C2</text></g>
-<g transform="translate(-97.69 193.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C3</text></g>
-<g transform="translate(-76.90 205.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C4</text></g>
-<g transform="translate(-56.12 217.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C5</text></g>
-<g transform="translate(-35.33 229.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C6</text></g>
-<g transform="translate(-14.55 241.90) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C7</text></g></g>
-<g class="iso-row-labels"><g transform="translate(160.04 157.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R0</text></g>
-<g transform="translate(139.26 169.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R1</text></g>
-<g transform="translate(118.47 181.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R2</text></g>
-<g transform="translate(97.69 193.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R3</text></g>
-<g transform="translate(76.90 205.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R4</text></g>
-<g transform="translate(56.12 217.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R5</text></g>
-<g transform="translate(35.33 229.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R6</text></g>
-<g transform="translate(14.55 241.90) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R7</text></g></g>
+<g class="iso-col-labels"><g transform="translate(-160.04 132.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C0</text></g>
+<g transform="translate(-139.26 144.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C1</text></g>
+<g transform="translate(-118.47 156.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C2</text></g>
+<g transform="translate(-97.69 168.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C3</text></g>
+<g transform="translate(-76.90 180.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C4</text></g>
+<g transform="translate(-56.12 192.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C5</text></g>
+<g transform="translate(-35.33 204.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C6</text></g>
+<g transform="translate(-14.55 216.25) rotate(-30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="end">C7</text></g></g>
+<g class="iso-row-labels"><g transform="translate(160.04 132.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R0</text></g>
+<g transform="translate(139.26 144.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R1</text></g>
+<g transform="translate(118.47 156.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R2</text></g>
+<g transform="translate(97.69 168.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R3</text></g>
+<g transform="translate(76.90 180.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R4</text></g>
+<g transform="translate(56.12 192.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R5</text></g>
+<g transform="translate(35.33 204.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R6</text></g>
+<g transform="translate(14.55 216.25) rotate(30)"><text x="0" y="2.45" fill="#57606a" font-size="7" font-family="sans-serif" text-anchor="start">R7</text></g></g>
     </g>
   </svg>

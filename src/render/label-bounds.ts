@@ -6,6 +6,7 @@
 
 import type { LabelMode, RowLabelStyle } from '../data/types';
 import type { GeometryConfig } from './geometry';
+import type { LabelLifts } from './label-clearance';
 import { axisLabelAnchor, axisLabelCorners, estimateTextWidth, labelGridPoint, type LabelLines } from './label-layout';
 
 // Half-extents of a (possibly rotated) label box around its anchor point
@@ -34,17 +35,16 @@ export function visitLabelBounds(params: {
   geometryConfig: GeometryConfig;
   colLabelAngle?: number;
   rowLabelAngle?: number;
-  labelLift?: number;
+  labelLifts: LabelLifts;
   visit: (x: number, y: number) => void;
 }): void {
-  const { cols, rows, colLabels, rowLabels, colLabelInterval, rowLabelInterval, showRowLabels, rowLabelStyle, lines, labelMode, labelFontSize, geometryConfig, colLabelAngle, rowLabelAngle, visit } = params;
-  const lift = params.labelLift ?? 0;
+  const { cols, rows, colLabels, rowLabels, colLabelInterval, rowLabelInterval, showRowLabels, rowLabelStyle, lines, labelMode, labelFontSize, geometryConfig, colLabelAngle, rowLabelAngle, labelLifts, visit } = params;
 
   const visitAxisLabel = (axis: 'col' | 'row', index: number, angleDeg: number | undefined, width: number, height: number): void => {
     const anchor = axisLabelAnchor(axis, index, lines, geometryConfig);
     const corners = axisLabelCorners({
       x: anchor.x,
-      y: anchor.y - lift,
+      y: anchor.y - labelLifts[axis],
       angleDeg: angleDeg ?? 0,
       textAnchor: anchor.textAnchor,
       width,
@@ -64,7 +64,7 @@ export function visitLabelBounds(params: {
         continue;
       }
       const point = labelGridPoint(c, lines.rLabel, geometryConfig);
-      const y = point.y - lift;
+      const y = point.y - labelLifts.col;
       const [hw, hh] = labelMargins(label.length, labelFontSize, colLabelAngle, 0);
       visit(point.x - hw, y - hh);
       visit(point.x + hw, y + hh);
@@ -82,7 +82,7 @@ export function visitLabelBounds(params: {
         continue;
       }
       const point = labelGridPoint(lines.cLabel, r, geometryConfig);
-      const y = point.y - lift;
+      const y = point.y - labelLifts.row;
       // Approximate width based on font size and text length, then add padding and safety margins
       const [rotW, rotH] = labelMargins(label.length, styleFontSize, rowLabelAngle, padding);
       const horizontalMargin = Math.max(30, rotW);

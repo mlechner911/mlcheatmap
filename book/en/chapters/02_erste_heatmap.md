@@ -35,6 +35,7 @@ const svg = grid.render({ shape: 'prism', colorScheme: 'emerald' });
 | `opacity` | `1.0` | Opacity of the columns |
 | `showGrid` | `true` | Base grid lines on the floor |
 | `labelPosition` | `'front'` | Place labels in front of or behind the grid |
+| `labelLift` | automatic | Raises the labels (px); left out, labels in front move down clear of negative values |
 | `interactive` | `true` | Tooltips and hover highlights |
 | `animated` | `true` | Staggered entrance animation upon loading |
 

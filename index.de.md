@@ -224,7 +224,7 @@ Du kannst die Darstellung anpassen, indem du diese Einstellungen an `.render()` 
 | `gridCells` | `'all' \| 'data'` | `'all'` | Bodenlinien für alle Zellen oder nur unter Zellen mit Wert. |
 | `interpolateColors` | `boolean` | `false` | Aktiviert stufenlose Farbverläufe (RGB-Farbinterpolation). |
 | `showRowLabels` | `boolean` | `true` | Schaltet die Sichtbarkeit der Zeilenbeschriftungen (Serientext) ein/aus. |
-| `colLabelAngle` / `rowLabelAngle` | `number` | `0` | Drehung der Beschriftungen in Grad um den Ankerpunkt. Label-Anhebung: `labelLift` (px, Default `0`) setzt Labels auf die Wandoberkante; die Wand zieht Führungslinien zu jeder Gitterlinie. `rowLabelAngle: -30` richtet Tageslabels bei 30°-Projektion an der Zeilenachse aus. |
+| `colLabelAngle` / `rowLabelAngle` | `number` | `0` | Drehung der Beschriftungen in Grad um den Ankerpunkt. Label-Anhebung: `labelLift` (px) setzt Labels auf die Wandoberkante; ohne Angabe rücken Labels vor dem Raster nur dort nach unten, wo negative Werte sie verdecken würden; die Wand zieht Führungslinien zu jeder Gitterlinie. `rowLabelAngle: -30` richtet Tageslabels bei 30°-Projektion an der Zeilenachse aus. |
 | `rowLabelStyle` | `RowLabelStyle` | `undefined` | Eigene Formatierung der Zeilenbeschriftungen (Hintergrund-Boxen, Farben, Padding, Schriftgröße). |
 
 ---

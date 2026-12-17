@@ -1,11 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-82.33 -20.00 512.34 248.14" width="100%" height="100%">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-82.33 -20.00 512.34 239.23" width="100%" height="100%">
     <!-- Generated with MLC Isometric 3D Heatmap Library -->
     <metadata>
     <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
              xmlns:dc="http://purl.org/dc/elements/1.1/">
       <rdf:Description rdf:about="">
         <dc:creator>Michael Lechner</dc:creator>
-        <dc:date>2026-11-04</dc:date>
+        <dc:date>2026-12-17</dc:date>
         <dc:title>MLC Isometric 3D Heatmap</dc:title>
         <dc:description>Generated with MLC Isometric 3D Heatmap Library</dc:description>
       </rdf:Description>
@@ -170,12 +170,12 @@
 <g class="iso-bar iso-surface iso-d24 iso-neg" data-col="23" data-row="1" data-value="-16"><title>Series B (Background), 23:00 — Value: -16</title><polygon class="iso-face-right" points="339.81,150.40 327.76,155.27 327.76,155.27 339.81,150.40" fill="#882e08" stroke="#882e08" stroke-linejoin="round" /><path class="iso-face-right" d="M 324.98,144.41 L 324.98,157.16 C 327.45,157.91 329.92,158.41 332.40,159.41 L 332.40,147.41 Z" fill="#882e08" stroke="#882e08" /><path class="iso-face-right" d="M 332.40,147.41 L 332.40,159.41 C 334.87,160.41 337.34,151.41 339.81,150.40 L 339.81,150.40 Z" fill="#882e08" stroke="#882e08" /><path class="iso-face-top" d="M 312.92,162.03 C 315.40,162.78 317.87,163.28 320.34,164.28 L 332.40,159.41 C 329.92,158.41 327.45,157.91 324.98,157.16 Z" fill="#c2410c" stroke="#c2410c" /><path class="iso-face-top" d="M 320.34,164.28 C 322.81,165.28 325.29,156.28 327.76,155.27 L 339.81,150.40 C 337.34,151.41 334.87,160.41 332.40,159.41 Z" fill="#c2410c" stroke="#c2410c" /><path class="iso-face-top" d="M 312.92,149.28 C 315.40,150.28 317.87,151.28 320.34,152.28 L 332.40,147.41 C 329.92,146.41 327.45,145.41 324.98,144.41 Z" fill="#c2410c" stroke="#c2410c" /><path class="iso-face-top" d="M 320.34,152.28 C 322.81,153.28 325.29,154.28 327.76,155.27 L 339.81,150.40 C 337.34,149.41 334.87,148.41 332.40,147.41 Z" fill="#c2410c" stroke="#c2410c" /><path class="iso-face-right" d="M 312.92,149.28 L 312.92,162.03 C 315.40,162.78 317.87,163.28 320.34,164.28 L 320.34,152.28 Z" fill="#882e08" stroke="#882e08" /><path class="iso-face-right" d="M 320.34,152.28 L 320.34,164.28 C 322.81,165.28 325.29,156.28 327.76,155.27 L 327.76,155.27 Z" fill="#882e08" stroke="#882e08" /></g>
 <polygon class="iso-grid-cell" points="311.53,149.84 296.70,155.84 311.53,161.83 326.37,155.84" fill="none" stroke="#e1e4e8" stroke-width="0.5" />
 <g class="iso-bar iso-surface iso-d25" data-col="23" data-row="2" data-value="14"><title>Series C (Network), 23:00 — Value: 14</title><polygon class="iso-face-right" points="324.98,156.40 312.92,161.27 312.92,161.27 324.98,156.40" fill="#0a73a3" stroke="#0a73a3" stroke-linejoin="round" /><path class="iso-face-top" d="M 298.09,143.65 C 300.56,145.02 303.03,146.77 305.51,147.77 L 317.56,142.90 C 315.09,141.90 312.62,140.15 310.14,138.78 Z" fill="#0ea5e9" stroke="#0ea5e9" /><path class="iso-face-right" d="M 298.09,155.27 L 298.09,143.65 C 300.56,145.02 303.03,146.77 305.51,147.77 L 305.51,158.27 C 303.03,157.27 300.56,156.27 298.09,155.27 Z" fill="#0a73a3" stroke="#0a73a3" /><path class="iso-face-top" d="M 305.51,147.77 C 307.98,148.77 310.45,158.52 312.92,161.27 L 324.98,156.40 C 322.51,153.65 320.03,143.90 317.56,142.90 Z" fill="#0ea5e9" stroke="#0ea5e9" /><path class="iso-face-right" d="M 305.51,158.27 L 305.51,147.77 C 307.98,148.77 310.45,158.52 312.92,161.27 L 312.92,161.27 C 310.45,160.27 307.98,159.27 305.51,158.27 Z" fill="#0a73a3" stroke="#0a73a3" /></g>
-<g class="iso-col-labels"><g transform="translate(-40.05 42.80) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12AM</text></g>
-<g transform="translate(48.96 78.76) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6AM</text></g>
-<g transform="translate(137.96 114.72) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12PM</text></g>
-<g transform="translate(226.97 150.69) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6PM</text></g></g>
-<g class="iso-row-labels"><g transform="translate(351.59 168.67) rotate(22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Users (A)</text></g>
-<g transform="translate(336.75 174.66) rotate(22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Background (B)</text></g>
-<g transform="translate(321.92 180.66) rotate(22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Network (C)</text></g></g>
+<g class="iso-col-labels"><g transform="translate(-40.05 33.89) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12AM</text></g>
+<g transform="translate(48.96 69.85) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6AM</text></g>
+<g transform="translate(137.96 105.81) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">12PM</text></g>
+<g transform="translate(226.97 141.78) rotate(-22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="end">6PM</text></g></g>
+<g class="iso-row-labels"><g transform="translate(351.59 159.76) rotate(22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Users (A)</text></g>
+<g transform="translate(336.75 165.75) rotate(22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Background (B)</text></g>
+<g transform="translate(321.92 171.74) rotate(22)"><text x="0" y="3.50" fill="#57606a" font-size="10" font-family="sans-serif" text-anchor="start">Network (C)</text></g></g>
     </g>
   </svg>

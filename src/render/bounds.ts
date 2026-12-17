@@ -9,6 +9,7 @@ import { GeometryConfig, getGridIntersection, getBarVertices, getRibbonPoints, s
 import type { LabelMode } from '../data/types';
 import type { LabelLines } from './label-layout';
 import { visitLabelBounds } from './label-bounds';
+import type { LabelLifts } from './label-clearance';
 
 export interface Bounds {
   minX: number;
@@ -41,7 +42,7 @@ export function calculateBounds(params: {
   axisWallHeight?: number;
   colLabelAngle?: number;
   rowLabelAngle?: number;
-  labelLift?: number;
+  labelLifts: LabelLifts;
 }): Bounds {
   const {
     cols,
@@ -67,7 +68,7 @@ export function calculateBounds(params: {
     axisWallHeight,
     colLabelAngle,
     rowLabelAngle,
-    labelLift
+    labelLifts
   } = params;
 
 
@@ -208,7 +209,7 @@ export function calculateBounds(params: {
     geometryConfig,
     colLabelAngle,
     rowLabelAngle,
-    labelLift,
+    labelLifts,
     visit: updateBounds,
   });
 

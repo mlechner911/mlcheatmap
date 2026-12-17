@@ -145,7 +145,7 @@ export type ColorSchemePreset =
    rowLabels?: string[];
    rowLabelInterval?: number | 'auto'; // 'auto' drops as many labels as needed to avoid overlaps
    rowLabelAngle?: number;  // Row label rotation in degrees (default: 0). ~-projectionAngle aligns labels with the row axis.
-   labelLift?: number;      // Vertical uplift in px for all axis labels (default: 0). Set to wall height to seat labels on top of axis walls.
+   labelLift?: number;      // Vertical uplift in px for all axis labels. Set to wall height to seat labels on top of axis walls. By default, labels in front move down clear of negative values; 0 turns that off.
    showRowLabels?: boolean; // Toggle row label visibility (default: true). NOTE: passing rowLabels: undefined falls back to the grid's own labels.
    rowLabelStyle?: RowLabelStyle; // Background pill / styling for row labels
    interactive?: boolean;

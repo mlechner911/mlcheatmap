@@ -224,7 +224,7 @@ Configure the output by passing these settings to `.render()` or `renderHeatmap(
 | `labelFontSize` | `number` | `9` | Font size of axis labels in px. |
 | `gridCells` | `'all' \| 'data'` | `'all'` | Draw floor lines for every cell or only under cells with a value. |
 | `showRowLabels` | `boolean` | `true` | Toggle visibility of row labels (series annotations). |
-| `colLabelAngle` / `rowLabelAngle` | `number` | `0` | Label rotation in degrees about the anchor. Label uplift: `labelLift` (px, default `0`) seats labels on top of axis walls; walls draw ruling lines from each label down to its grid line. `rowLabelAngle: -30` aligns day labels with the row axis at 30° projection. |
+| `colLabelAngle` / `rowLabelAngle` | `number` | `0` | Label rotation in degrees about the anchor. Label uplift: `labelLift` (px) seats labels on top of axis walls; left out, labels in front move down only where negative values would cover them; walls draw ruling lines from each label down to its grid line. `rowLabelAngle: -30` aligns day labels with the row axis at 30° projection. |
 | `rowLabelStyle` | `RowLabelStyle` | `undefined` | Custom styling for row labels (colors, background boxes, padding, radius, font size). |
 
 ---
