@@ -29,7 +29,9 @@
     "book:images": "node book/generate-images.mjs",
     "preview": "vite preview",
     "test": "vitest run",
-    "prepublishOnly": "node scripts/check-release.mjs && npm run build"
+    "version:sync": "node scripts/sync-version.mjs",
+    "version:check": "node scripts/sync-version.mjs --check",
+    "prepublishOnly": "npm run version:check && node scripts/check-release.mjs && npm run build"
   },
   "keywords": [
     "heatmap",
