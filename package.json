@@ -21,7 +21,8 @@
     "dist",
     "playground",
     "skills",
-    "CHANGELOG.md"
+    "CHANGELOG.md",
+    "SECURITY.md"
   ],
   "scripts": {
     "dev": "vite --host",
