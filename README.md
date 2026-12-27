@@ -302,6 +302,24 @@ node demo/generator.js --preset=loss-landscape --color=sunset --angle=30 \
 # ... or the full batch: bash demo/generate.sh
 ```
 
+## In the Real World
+
+These screenshots come from the statistics page of MLC Sensor Monitoring, our monitoring system for refrigerators, freezers and storage rooms. The data is about 5,000 events from 90 days in its demo system, from out-of-range temperatures to low batteries.
+
+**When in the week do events pile up?** Each block is one hour of one weekday. The Thursday 11:00 peak stands out at once, and a click on a block lists the events behind it.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mlechner911/mlcheatmap/main/docs/images/sensor-monitoring-weekly-rhythm-dark.webp">
+  <img src="https://raw.githubusercontent.com/mlechner911/mlcheatmap/main/docs/images/sensor-monitoring-weekly-rhythm-light.webp" alt="Isometric heatmap of events, 24 hours by 7 weekdays, with a clear peak on Thursday at 11:00" width="800">
+</picture>
+
+**On which days?** The same events as a month calendar. Height and color both show the number of events per day.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mlechner911/mlcheatmap/main/docs/images/sensor-monitoring-calendar-dark.webp">
+  <img src="https://raw.githubusercontent.com/mlechner911/mlcheatmap/main/docs/images/sensor-monitoring-calendar-light.webp" alt="Isometric month calendar of October 2026, where taller and darker blocks mark days with more events" width="800">
+</picture>
+
 ## Visual Examples
 
 Here are some pre-rendered SVG examples demonstrating the library's capabilities:
